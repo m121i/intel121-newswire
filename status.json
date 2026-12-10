@@ -1,18 +1,19 @@
 {
-  "started_at": "2026-12-10T12:36:07+00:00",
-  "finished_at": "2026-12-10T12:36:22+00:00",
-  "duration_seconds": 15.4,
+  "started_at": "2026-12-10T12:41:07+00:00",
+  "finished_at": "2026-12-10T12:41:24+00:00",
+  "duration_seconds": 17.1,
   "dispatch_interval_seconds": 900,
   "items": {
-    "fetched": 7,
-    "fresh": 7,
-    "relevant": 1,
-    "unseen": 0,
-    "unique": 0
+    "fetched": 10,
+    "fresh": 10,
+    "relevant": 3,
+    "unseen": 2,
+    "unique": 2,
+    "posted": 2
   },
-  "posted": 0,
-  "delivered": null,
-  "last_posted_at": "2026-12-10T12:31:23+00:00",
+  "posted": 2,
+  "delivered": true,
+  "last_posted_at": "2026-12-10T12:41:24+00:00",
   "sources": {
     "wsj": {
       "status": "ok",
@@ -21,17 +22,17 @@
     },
     "bloomberg": {
       "status": "ok",
-      "fetched": 0,
+      "fetched": 1,
       "in_window": 100
     },
     "nyt_world": {
       "status": "ok",
-      "fetched": 0,
+      "fetched": 2,
       "in_window": 54
     },
     "nyt_politics": {
       "status": "ok",
-      "fetched": 0,
+      "fetched": 1,
       "in_window": 30
     },
     "cnbc": {
@@ -86,7 +87,7 @@
     },
     "theatlantic": {
       "status": "ok",
-      "fetched": 2,
+      "fetched": 0,
       "in_window": 25
     },
     "theinformation": {
@@ -117,7 +118,7 @@
     "puck": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 65
+      "in_window": 67
     },
     "economist": {
       "status": "ok",
@@ -152,7 +153,7 @@
     "calcalist": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 19
+      "in_window": 18
     },
     "globes": {
       "status": "ok",
@@ -166,7 +167,7 @@
     },
     "thenational": {
       "status": "ok",
-      "fetched": 0,
+      "fetched": 1,
       "in_window": 100
     },
     "middleeasteye": {
@@ -191,7 +192,7 @@
     },
     "zawya": {
       "status": "ok",
-      "fetched": 0,
+      "fetched": 1,
       "in_window": 100
     },
     "aljazeera": {
@@ -202,7 +203,7 @@
     "almonitor": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 55
+      "in_window": 58
     },
     "amwaj": {
       "status": "ok",
@@ -240,8 +241,9 @@
       "in_window": 6
     },
     "responsiblestatecraft": {
-      "status": "error",
-      "detail": "HTTPError: HTTP 503 from https://responsiblestatecraft.org/feed/"
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 30
     },
     "foreignpolicy": {
       "status": "ok",
@@ -256,12 +258,12 @@
     "csis": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 80
+      "in_window": 81
     },
     "fdd": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 11
+      "in_window": 12
     },
     "breakingdefense": {
       "status": "ok",
@@ -270,7 +272,7 @@
     },
     "defensenews": {
       "status": "ok",
-      "fetched": 1,
+      "fetched": 0,
       "in_window": 10
     },
     "therecord": {
@@ -434,7 +436,7 @@
     },
     "wired": {
       "status": "ok",
-      "fetched": 1,
+      "fetched": 0,
       "in_window": 50
     },
     "techreview": {
@@ -455,7 +457,7 @@
     "airmail": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 11
+      "in_window": 10
     },
     "vanityfair": {
       "status": "ok",
@@ -474,7 +476,7 @@
     },
     "cbsnews": {
       "status": "ok",
-      "fetched": 0,
+      "fetched": 1,
       "in_window": 30
     },
     "maxraskin": {
@@ -500,12 +502,12 @@
     "rosenberg": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 5
+      "in_window": 4
     },
     "schleifer": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 6
+      "in_window": 7
     },
     "danielmael": {
       "status": "ok",
@@ -539,111 +541,111 @@
     }
   },
   "consecutive_empty": {
-    "wsj": 3,
-    "bloomberg": 27,
-    "nyt_world": 2,
-    "nyt_politics": 17,
+    "wsj": 4,
+    "bloomberg": 0,
+    "nyt_world": 0,
+    "nyt_politics": 0,
     "cnbc": 0,
-    "apnews": 197,
-    "ft_world": 1,
-    "ft_mideast": 188,
-    "reuters": 40,
-    "semafor": 7,
-    "axios": 20,
-    "politico": 18,
-    "politico_eu": 4,
-    "thehill": 6,
-    "theatlantic": 0,
-    "theinformation": 5,
-    "thefp": 16,
-    "freebeacon": 29,
-    "wapo_politics": 6,
-    "foxnews_politics": 6,
-    "puck": 38,
-    "economist": 27,
-    "timesofisrael": 50,
-    "jpost": 31,
-    "haaretz": 4,
-    "israelhayom": 31,
-    "ynet": 2327,
-    "calcalist": 3,
-    "globes": 1186,
-    "jta": 2,
-    "thenational": 3,
-    "middleeasteye": 27,
-    "agbi": 3890,
+    "apnews": 198,
+    "ft_world": 2,
+    "ft_mideast": 189,
+    "reuters": 41,
+    "semafor": 8,
+    "axios": 21,
+    "politico": 19,
+    "politico_eu": 5,
+    "thehill": 7,
+    "theatlantic": 1,
+    "theinformation": 6,
+    "thefp": 17,
+    "freebeacon": 30,
+    "wapo_politics": 7,
+    "foxnews_politics": 7,
+    "puck": 39,
+    "economist": 28,
+    "timesofisrael": 51,
+    "jpost": 32,
+    "haaretz": 5,
+    "israelhayom": 32,
+    "ynet": 2328,
+    "calcalist": 4,
+    "globes": 1187,
+    "jta": 3,
+    "thenational": 0,
+    "middleeasteye": 28,
+    "agbi": 3891,
     "forbesme": 0,
-    "gulfnews": 3,
-    "zawya": 1,
-    "aljazeera": 14,
-    "almonitor": 106,
-    "amwaj": 100,
-    "meed": 27,
-    "tasnim": 26075,
-    "irna": 2,
-    "sana": 19123,
-    "warontherocks": 41,
-    "intelligenceonline": 88,
-    "responsiblestatecraft": 88,
-    "foreignpolicy": 77,
-    "foreignaffairs": 248,
-    "csis": 264,
-    "fdd": 140,
-    "breakingdefense": 175,
-    "defensenews": 0,
-    "therecord": 198,
-    "cyberscoop": 169,
+    "gulfnews": 4,
+    "zawya": 0,
+    "aljazeera": 15,
+    "almonitor": 107,
+    "amwaj": 101,
+    "meed": 28,
+    "tasnim": 26076,
+    "irna": 3,
+    "sana": 19124,
+    "warontherocks": 42,
+    "intelligenceonline": 89,
+    "responsiblestatecraft": 89,
+    "foreignpolicy": 78,
+    "foreignaffairs": 249,
+    "csis": 265,
+    "fdd": 141,
+    "breakingdefense": 176,
+    "defensenews": 1,
+    "therecord": 199,
+    "cyberscoop": 170,
     "dcd": 0,
-    "techcrunch": 125,
-    "sportico": 18,
-    "fos": 17,
-    "espn_nfl": 7,
-    "whitehouse": 461,
-    "statedept": 10584,
-    "treasury": 250,
-    "sec": 788,
-    "centcom": 297,
-    "pmo_israel": 41,
-    "q_principals_us": 90,
-    "q_israel_leaders": 8,
-    "q_gulf_capital": 4,
-    "q_defense_tech": 279,
-    "q_private_capital": 8,
-    "q_jewish_politics": 75,
-    "q_michigan": 160,
-    "q_kraft_nfl": 4,
-    "q_syria": 2007,
-    "q_abraham_accords": 1626,
-    "newlines": 297,
-    "arabnews": 5,
-    "japantimes": 28,
-    "sfstandard": 2,
-    "thebanner": 112,
-    "telegraph": 6,
-    "africaintelligence": 81,
-    "glitz": 26067,
-    "lalettre": 12768,
-    "wired": 0,
-    "techreview": 17,
-    "nymag": 6,
-    "punchbowl": 6,
-    "airmail": 646,
-    "vanityfair": 17,
-    "thetimes": 3,
-    "cnn": 17,
-    "cbsnews": 6,
-    "maxraskin": 12635,
-    "friedman": 12,
-    "ignatius": 100,
-    "stephens": 12,
-    "rosenberg": 3768,
-    "schleifer": 164,
-    "danielmael": 26064,
-    "wapo_world": 5,
-    "theathletic": 507,
-    "texasmonthly": 109,
-    "colossus": 5648,
-    "callmeback": 943
+    "techcrunch": 126,
+    "sportico": 19,
+    "fos": 18,
+    "espn_nfl": 8,
+    "whitehouse": 462,
+    "statedept": 10585,
+    "treasury": 251,
+    "sec": 789,
+    "centcom": 298,
+    "pmo_israel": 42,
+    "q_principals_us": 91,
+    "q_israel_leaders": 9,
+    "q_gulf_capital": 5,
+    "q_defense_tech": 280,
+    "q_private_capital": 9,
+    "q_jewish_politics": 76,
+    "q_michigan": 161,
+    "q_kraft_nfl": 5,
+    "q_syria": 2008,
+    "q_abraham_accords": 1627,
+    "newlines": 298,
+    "arabnews": 6,
+    "japantimes": 29,
+    "sfstandard": 3,
+    "thebanner": 113,
+    "telegraph": 7,
+    "africaintelligence": 82,
+    "glitz": 26068,
+    "lalettre": 12769,
+    "wired": 1,
+    "techreview": 18,
+    "nymag": 7,
+    "punchbowl": 7,
+    "airmail": 647,
+    "vanityfair": 18,
+    "thetimes": 4,
+    "cnn": 18,
+    "cbsnews": 0,
+    "maxraskin": 12636,
+    "friedman": 13,
+    "ignatius": 101,
+    "stephens": 13,
+    "rosenberg": 3769,
+    "schleifer": 165,
+    "danielmael": 26065,
+    "wapo_world": 6,
+    "theathletic": 508,
+    "texasmonthly": 110,
+    "colossus": 5649,
+    "callmeback": 944
   },
   "consecutive_parse_fail": {
     "wsj": 0,
